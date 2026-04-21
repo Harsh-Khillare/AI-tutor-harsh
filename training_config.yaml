@@ -1,0 +1,32 @@
+# Training Configuration for T5 Error Explanation Model
+
+# Learning Rate
+learning_rate: 1e-4
+
+# Batch Size
+batch_size: 8
+
+# Number of Epochs
+num_epochs: 3
+
+# Warmup Steps
+warmup_steps: 500
+
+# Maximum Sequence Lengths
+max_seq_length: 512
+max_target_length: 256
+
+# Weight Decay for Regularization
+weight_decay: 0.01
+
+# Number of Workers for Data Loading
+num_workers: 4
+
+# Gradient Accumulation Steps
+gradient_accumulation_steps: 1
+
+# Device (cuda or cpu)
+device: cuda
+
+# Random Seed for Reproducibility
+seed: 42

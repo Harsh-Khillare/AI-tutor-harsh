@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int total_score = 100;
+    
+    // Attempting to print the score
+    cout << "The score is: " << score << endl;
+    
+    return 0;
+}
+
+
+
+
+
+program.cpp: In function 'int main()':
+program.cpp:8:33: error: 'score' was not declared in this scope; did you mean 'total_score'?
+    8 |     cout << "The score is: " << score << endl;
+      |                                 ^~~~~
+      |                                 total_score
